@@ -1,12 +1,7 @@
-form{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 1rem;
+section {
+  display: flex;
+  flex-direction: row;
 }
-button{
-    height: 1rem;
-}
-input{
-    height:1rem;
+.Bank {
+  border: 1px, solid, black;
 }

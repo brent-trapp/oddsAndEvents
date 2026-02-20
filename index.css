@@ -3,5 +3,10 @@ section {
   flex-direction: row;
 }
 .Bank {
-  border: 1px, solid, black;
+  display: flex;
+  align-items: center;
+  border: 1px solid black;
+  height: 2rem;
+  border-radius: 4px;
+  width: 60vh;
 }
